@@ -1,0 +1,523 @@
+
+.attendance-leave-page {
+  width: 100%;
+  color: #243047;
+}
+
+.attendance-top-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.attendance-top-heading > div:first-child > span,
+.attendance-page-heading > span {
+  color: #6479bd;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.attendance-top-heading h1 {
+  font-size: 27px;
+  margin: 7px 0;
+  color: #172b4d;
+}
+
+.attendance-top-heading p,
+.attendance-page-heading p {
+  color: #8490a4;
+  font-size: 13px;
+}
+
+.attendance-top-icon {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  background: #eaf0ff;
+  color: #526bc0;
+  font-size: 28px;
+}
+
+.attendance-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #e9edf4;
+  border-radius: 13px;
+  margin-bottom: 22px;
+}
+
+.attendance-tabs button {
+  border: none;
+  background: transparent;
+  color: #68758b;
+  padding: 12px 15px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.attendance-tabs button span {
+  margin-right: 7px;
+  font-size: 15px;
+}
+
+.attendance-tabs button:hover,
+.attendance-tabs button.active {
+  background: #eaf0ff;
+  color: #405db5;
+}
+
+.attendance-content {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.attendance-welcome,
+.attendance-action-panel,
+.attendance-table-panel,
+.leave-form-panel,
+.attendance-empty-panel {
+  background: #fff;
+  border: 1px solid #e9edf4;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(26, 45, 80, 0.035);
+}
+
+.attendance-welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.attendance-welcome > div:first-child > span {
+  font-size: 10px;
+  font-weight: 800;
+  color: #6479bd;
+  letter-spacing: 1.5px;
+}
+
+.attendance-welcome h2,
+.attendance-page-heading h2 {
+  margin: 9px 0;
+  font-size: 22px;
+  color: #172b4d;
+}
+
+.attendance-welcome p,
+.attendance-panel-heading p {
+  color: #8993a5;
+  font-size: 13px;
+  margin: 0;
+}
+
+.attendance-date {
+  padding: 14px 20px;
+  background: #f3f6ff;
+  border-radius: 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.attendance-date span,
+.attendance-clock-card span,
+.monthly-attendance-info span {
+  font-size: 10px;
+  font-weight: 700;
+  color: #8993a5;
+}
+
+.attendance-date strong {
+  color: #405db5;
+  font-size: 14px;
+}
+
+.attendance-summary-grid,
+.leave-balance-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.attendance-summary-card,
+.leave-balance-card {
+  background: #fff;
+  padding: 22px;
+  border-radius: 14px;
+  border: 1px solid #e9edf4;
+}
+
+.summary-icon,
+.leave-balance-card > span {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  font-weight: 800;
+}
+
+.present-icon {
+  color: #16885c;
+  background: #e5f7ee;
+}
+
+.absent-icon {
+  color: #d94b56;
+  background: #fff0f0;
+}
+
+.late-icon {
+  color: #c58b24;
+  background: #fff5df;
+}
+
+.attendance-summary-card p,
+.leave-balance-card p {
+  color: #8290a5;
+  font-size: 12px;
+  margin: 15px 0 6px;
+}
+
+.attendance-summary-card h2,
+.leave-balance-card h2 {
+  font-size: 25px;
+  margin: 0;
+  color: #253b60;
+}
+
+.attendance-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.attendance-panel-heading h3 {
+  font-size: 16px;
+  color: #243b60;
+  margin: 0 0 7px;
+}
+
+.attendance-live-status {
+  background: #eef2ff;
+  color: #4e63ad;
+  border-radius: 20px;
+  padding: 7px 13px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.attendance-clock-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.attendance-clock-card {
+  background: #f7f9fd;
+  border: 1px solid #edf0f6;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.attendance-clock-card h2 {
+  font-size: 25px;
+  color: #243b60;
+  margin: 10px 0;
+}
+
+.attendance-clock-card small {
+  color: #8993a5;
+}
+
+.attendance-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.attendance-buttons button,
+.submit-leave-button {
+  padding: 12px 21px;
+  border: none;
+  border-radius: 9px;
+  font-weight: 700;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.checkin-button,
+.submit-leave-button {
+  background: #315fc1;
+  color: white;
+}
+
+.checkout-button {
+  background: #eaf0ff;
+  color: #405db5;
+}
+
+.attendance-buttons button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.attendance-note {
+  color: #8a94a7;
+  font-size: 11px;
+  margin-top: 17px;
+  line-height: 1.6;
+}
+
+.attendance-page-heading {
+  margin-bottom: 22px;
+}
+
+.monthly-attendance-info,
+.leave-status-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.monthly-attendance-info > div,
+.leave-status-summary > div {
+  background: #f7f9fd;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.monthly-attendance-info strong,
+.leave-status-summary strong {
+  font-size: 19px;
+  color: #304b80;
+}
+
+.attendance-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.attendance-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 570px;
+}
+
+.attendance-data-table th {
+  background: #f5f7fc;
+  color: #65738c;
+  font-size: 11px;
+  font-weight: 700;
+  text-align: left;
+  padding: 14px;
+}
+
+.attendance-data-table td {
+  padding: 15px 14px;
+  border-bottom: 1px solid #edf0f5;
+  color: #4d5c73;
+  font-size: 12px;
+}
+
+.attendance-no-data {
+  text-align: center !important;
+  color: #929daf !important;
+  padding: 30px !important;
+}
+
+.attendance-status,
+.leave-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.attendance-status.present,
+.leave-status.approved {
+  background: #e4f7ed;
+  color: #188557;
+}
+
+.attendance-status.absent,
+.leave-status.rejected {
+  background: #fff0f0;
+  color: #d64e5a;
+}
+
+.attendance-status.late,
+.leave-status.pending {
+  background: #fff5df;
+  color: #b27b1c;
+}
+
+.leave-form-panel {
+  max-width: 100%;
+}
+
+.leave-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.leave-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.leave-form-field label {
+  color: #425471;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.leave-form-field input,
+.leave-form-field select,
+.leave-form-field textarea {
+  width: 100%;
+  border: 1px solid #dfe5ef;
+  background: #fbfcff;
+  border-radius: 9px;
+  padding: 12px;
+  outline: none;
+  color: #34445e;
+  font-size: 12px;
+  font-family: inherit;
+}
+
+.leave-form-field input:focus,
+.leave-form-field select:focus,
+.leave-form-field textarea:focus {
+  border-color: #5274cf;
+}
+
+.leave-form-field textarea {
+  resize: vertical;
+}
+
+.leave-full-width {
+  grid-column: 1 / -1;
+}
+
+.leave-form-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.leave-form-footer p {
+  color: #8993a5;
+  font-size: 11px;
+}
+
+.leave-balance-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.leave-balance-card > span {
+  color: #4b68bc;
+  background: #edf1ff;
+}
+
+.attendance-empty-panel {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.attendance-empty-panel > span {
+  color: #8b9bd2;
+  font-size: 30px;
+}
+
+.attendance-empty-panel h3 {
+  color: #34496b;
+  font-size: 16px;
+}
+
+.attendance-empty-panel p {
+  color: #8993a5;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.leave-status-summary {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 850px) {
+  .attendance-summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .leave-balance-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .monthly-attendance-info {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .attendance-tabs {
+    gap: 4px;
+  }
+
+  .attendance-tabs button {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 550px) {
+  .attendance-top-heading h1 {
+    font-size: 21px;
+  }
+
+  .attendance-welcome {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .attendance-summary-grid,
+  .leave-balance-grid,
+  .attendance-clock-grid,
+  .leave-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .leave-full-width {
+    grid-column: auto;
+  }
+
+  .leave-form-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .attendance-panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

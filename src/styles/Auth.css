@@ -1,0 +1,480 @@
+
+/* ==========================================
+   WORKFOLIO - PREMIUM CORPORATE AUTH THEME
+========================================== */
+
+:root {
+  --primary-navy: #172E50;
+  --primary-blue: #174BD8;
+  --deep-blue: #123BAE;
+  --soft-blue: #DCE7FA;
+  --background-ivory: #FAF8F3;
+  --muted-grey: #758198;
+  --border-grey: #E5E0D7;
+}
+
+/* Main authentication page */
+
+.auth-page {
+  min-height: 100vh;
+  min-height: 100svh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 15px;
+  position: relative;
+  isolation: isolate;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Office background */
+
+.auth-page::before {
+  content: "";
+  position: fixed;
+  inset: -10px;
+  z-index: -2;
+  background: url("https://images.unsplash.com/photo-1497366754035-f200968a6e72")
+    center / cover no-repeat;
+  filter: blur(7px);
+  transform: scale(1.02);
+}
+
+.auth-page::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: rgba(23, 46, 80, 0.25);
+}
+
+/* Authentication card */
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 32px 36px 27px;
+  border-radius: 20px;
+  background: rgba(250, 248, 243, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 25px 65px rgba(13, 29, 52, 0.25);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  animation: cardEntrance 0.7s ease;
+}
+
+/* Workfolio branding */
+
+.brand {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+}
+
+.brand-logo {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #172E50, #174BD8);
+  box-shadow: 0 7px 18px rgba(23, 46, 80, 0.22);
+  transition: transform 0.3s ease;
+}
+
+.brand-logo:hover {
+  transform: translateY(-3px);
+}
+
+.brand-logo svg {
+  width: 35px;
+  height: 35px;
+  display: block;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 29px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  letter-spacing: -1.1px;
+}
+
+/* Header */
+
+.auth-card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.auth-kicker {
+  color: var(--muted-grey);
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.auth-divider {
+  width: 100%;
+  height: 1px;
+  margin: 19px 0;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--border-grey),
+    transparent
+  );
+}
+
+/* Form heading */
+
+.auth-heading-group {
+  margin-bottom: 21px;
+}
+
+.login-title {
+  margin: 0 0 8px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 30px;
+  font-weight: 750;
+  color: var(--primary-navy);
+  letter-spacing: -0.8px;
+}
+
+.auth-subtitle {
+  margin: 0;
+  color: var(--muted-grey);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Form layout */
+
+.login-form,
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.8px;
+  color: var(--primary-navy);
+  margin-bottom: 9px;
+  font-weight: 750;
+}
+
+.form-group input {
+  width: 100%;
+  height: 53px;
+  padding: 0 16px;
+  border: 1px solid var(--border-grey);
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--primary-navy);
+  font-size: 13px;
+  outline: none;
+  transition: 0.25s ease;
+}
+
+.form-group input:hover {
+  border-color: #B8C4D5;
+}
+
+.form-group input:focus {
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 4px rgba(23, 75, 216, 0.10);
+}
+
+.form-group input::placeholder {
+  color: #929BAA;
+  font-size: 13px;
+}
+
+/* Password visibility */
+
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-right: 70px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  color: var(--primary-blue);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.password-toggle:hover {
+  color: var(--deep-blue);
+}
+
+/* Forgot password */
+
+.forgot-password-row {
+  display: flex;
+  justify-content: flex-end;
+  margin: -6px 0 0;
+}
+
+.forgot-password-row a {
+  color: var(--primary-blue);
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.forgot-password-row a:hover {
+  color: var(--deep-blue);
+  text-decoration: underline;
+}
+
+/* Primary button */
+
+.login-btn,
+.auth-button {
+  min-height: 53px;
+  width: 100%;
+  margin-top: 2px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(110deg, #172E50, #174BD8);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(23, 75, 216, 0.18);
+  transition: 0.25s ease;
+}
+
+.login-btn:hover,
+.auth-button:hover {
+  background: linear-gradient(110deg, #123BAE, #172E50);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(23, 46, 80, 0.22);
+}
+
+.login-btn:disabled,
+.auth-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.button-arrow {
+  display: inline-block;
+  margin-left: 10px;
+  font-size: 18px;
+  transition: transform 0.25s ease;
+}
+
+.auth-button:hover .button-arrow {
+  transform: translateX(4px);
+}
+
+/* Bottom links */
+
+.auth-bottom {
+  text-align: center;
+  margin-top: 19px;
+}
+
+.auth-switch,
+.register-link {
+  color: var(--muted-grey);
+  text-align: center;
+  font-size: 13px;
+  margin: 0;
+}
+
+.auth-switch a,
+.register-link a {
+  color: var(--primary-blue);
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.auth-switch a:hover,
+.register-link a:hover {
+  color: var(--deep-blue);
+  text-decoration: underline;
+}
+
+/* Security note */
+
+.auth-security-note {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  margin-top: 15px;
+  color: var(--muted-grey);
+  font-size: 11px;
+}
+
+.security-dot {
+  width: 7px;
+  height: 7px;
+  background: #29966D;
+  border-radius: 50%;
+}
+
+/* Footer */
+
+.auth-footer {
+  padding-top: 16px;
+  margin-top: 17px;
+  border-top: 1px solid var(--border-grey);
+  color: var(--muted-grey);
+  font-size: 11px;
+  text-align: center;
+}
+
+.page-footer {
+  margin-top: 20px;
+  font-size: 11px;
+  color: white;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Validation */
+
+.field-error {
+  display: block;
+  color: #C43D48;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+.input-error {
+  border: 1px solid #C43D48 !important;
+}
+
+.input-error:focus {
+  border-color: #C43D48 !important;
+  box-shadow: 0 0 0 3px rgba(196, 61, 72, 0.09);
+}
+
+/* Login page */
+
+.login-card {
+  max-width: 440px;
+  padding: 32px 36px 27px;
+}
+
+.login-card form {
+  gap: 16px;
+}
+
+/* Registration page */
+
+.register-card {
+  max-width: 440px;
+  padding: 27px 36px;
+}
+
+.register-card .auth-divider {
+  margin: 15px 0 18px;
+}
+
+.register-card .auth-heading-group {
+  margin-bottom: 18px;
+}
+
+.register-card .login-title {
+  font-size: 27px;
+}
+
+.register-card form {
+  gap: 13px;
+}
+
+.register-card .form-group input {
+  height: 45px;
+}
+
+.register-card .auth-button {
+  min-height: 49px;
+}
+
+.register-card .auth-bottom {
+  margin-top: 18px;
+}
+
+.register-card .auth-footer {
+  margin-top: 17px;
+}
+
+/* Animation */
+
+@keyframes cardEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+  .auth-card {
+    max-width: 390px;
+    padding: 27px 23px;
+    border-radius: 17px;
+  }
+
+  .brand h1 {
+    font-size: 26px;
+  }
+
+  .login-title {
+    font-size: 27px;
+  }
+
+  .auth-kicker {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+}
+
+@media (max-height: 850px) {
+  .auth-page:has(.register-card) {
+    justify-content: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auth-card,
+  .brand-logo,
+  .login-btn,
+  .auth-button,
+  .form-group input {
+    animation: none !important;
+    transition: none !important;
+  }
+}
